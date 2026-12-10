@@ -1,0 +1,24 @@
+
+
+IMAGEN 
+
+<div class="row justify-content-center">
+	<div class="col-12 mt-5">
+		<img style="max-width: 400px;margin: 0 auto;" class="img-responsive"
+			src="img/01/05/alvaro.jpg" alt="Banner">
+	</div>
+</div>
+
+
+ABRE TEXTOS:
+
+
+<div class="row justify-content-center">
+					<div class="col-11 col-md-8">
+						<p id="textos">
+
+CIERRA TEXTOS:
+
+</p>
+</div>
+</div>
